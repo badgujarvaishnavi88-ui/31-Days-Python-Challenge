@@ -12,3 +12,6 @@ It may include:
 
 Visual resources will be added as I continue learning and building projects.
 
+## Python Challenge Infographic
+
+![31 Days Python Challenge](Images-and-Visuals/Python_31_Day_Challenge_Infographic.png)
