@@ -33,4 +33,28 @@ To strengthen my Python fundamentals through consistent learning, coding, and pr
 
 Thanks to Fortune Cloud Technologies for organizing this learning challenge.
 
+## 🖼️ Challenge Infographic
+
+Here is a visual summary of my 31 Days Python Programming Challenge.
+
+![31 Days Python Challenge](Images-and-Visuals/Python_31_Day_Challenge_Infographic.png)
+
+## 🛠️ Technologies Used
+
+- **Programming Language:** Python
+- **Code Editor:** VS Code
+- **Version Control:** Git and GitHub
+- **Documentation:** Markdown
+- **Learning Platform:** Fortune Cloud Technologies
+
+## 🌱 What I Learned
+
+- Understanding Python fundamentals.
+- Writing and executing Python programs.
+- Working with Python data structures.
+- Understanding Object-Oriented Programming.
+- Handling files and exceptions.
+- Practising problem-solving through coding.
+- Maintaining a consistent learning habit.
+
 **Learning every day, growing every day!** 🚀
