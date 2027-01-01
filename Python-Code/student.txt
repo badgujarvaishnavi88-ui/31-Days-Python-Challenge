@@ -1,0 +1,4 @@
+Name: Vaishnavi
+Course: Python Programming
+Status: Learning Python
+Goal: Become a Python Developer
